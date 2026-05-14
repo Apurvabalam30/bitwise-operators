@@ -1,0 +1,65 @@
+  Python 3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+a=5
+b=4
+a&b
+4
+a=2
+b=4
+a7b
+Traceback (most recent call last):
+  File "<pyshell#5>", line 1, in <module>
+    a7b
+NameError: name 'a7b' is not defined
+a=2
+b=4
+a&b
+0
+a=3
+b=6
+a&b
+2
+bin(3)
+'0b11'
+bin(6)
+'0b110'
+a=8
+b=9
+a&b
+8
+bin(8)
+'0b1000'
+bin(9)
+'0b1001'
+a=4
+b=6
+a/b
+0.6666666666666666
+a|b
+6
+a=8
+b=10
+a|b
+10
+a=6
+~a
+-7
+a=2
+b=4
+a^4
+6
+a=5
+a<<2
+20
+a=6
+a<<3
+48
+a=6
+a>>3
+0
+a=7
+a>>2
+1
+a=8
+a>>3
+1
